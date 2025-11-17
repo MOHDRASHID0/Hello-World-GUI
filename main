@@ -1,0 +1,21 @@
+#this is my persnol project
+
+import tkinter as tk
+
+window = tk.Tk()
+window.title("Hello World")
+window.geometry("300x200")  # Set window size
+
+
+label = tk.Label(
+    window,
+    text="Hello, World!",
+    font=("Inter", 18)  # Use a modern font
+)
+
+label.pack(
+    pady=40,  # Add padding on the y-axis
+    padx=20   # Add padding on the x-axis
+)
+
+window.mainloop()
